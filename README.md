@@ -1,2 +1,77 @@
-# di
-Santorini Travel Guide: Top Activities, Tours &amp; Things to Do
+# Top Santorini Tours & Activities: What to Do and Book
+
+Planning a visit to Santorini? This guide brings together a practical overview of the destination and a selection of bookable experiences to help you compare options before making plans.
+
+## Things to do in Santorini
+
+### 1. Premium Small-Group Catamaran Cruise with BBQ, Open Bar, Transfer
+
+[![Premium Small-Group Catamaran Cruise with BBQ, Open Bar, Transfer](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0b/85/30/48.jpg)](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Sailing-Cruise-to-Red-Beach-and-Akrotini%2Fd959-17549P2%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+- Rating: 4.9 (8,277 reviews)
+- From: 125.81 USD
+- Duration: 300 minutes
+Sail around Santorini on a Catamaran during this 5-hour Cruise, departing from Vlychada Marina. Sail past the island's highlights, such as the Red & White Beaches, the Indian Rocks, and the Venetian Lighthouse of Akrotiri. Stop for snorkeling, marvel at the scenic views of the Aegean Sea and the Volcanic Caldera, and enjoy our onboard BBQ Lunch or Dinner with open bar: white wine, beer, and soft drinks.
+
+### [**View details and book this activity**](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Sailing-Cruise-to-Red-Beach-and-Akrotini%2Fd959-17549P2%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+### 2. Private Santorini Tailor Made - Choice of the Guest!
+
+[![Private Santorini Tailor Made - Choice of the Guest!](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/0e/2f/f2/05.jpg)](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FPrivate-Santorini-Tailor-Made-Choice-of-the-guest%2Fd959-69212P8%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+- Rating: 5 (2,963 reviews)
+- From: 55.18 USD
+Go beyond the usual tourist path and discover the authentic heart of Santorini. On this private, fully customizable tour, you're the one in control. Tell us your interests, from hidden villages and unique viewpoints to local tastes and authentic experiences, and your personal guide will craft the perfect itinerary just for you. With an experienced local driver at your disposal, you can visit every corner of the...
+
+### [**View details and book this activity**](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FPrivate-Santorini-Tailor-Made-Choice-of-the-guest%2Fd959-69212P8%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+### 3. Santorini Wine Adventure with 12 Wine Tastings, Tapas and Sunset
+
+[![Santorini Wine Adventure with 12 Wine Tastings, Tapas and Sunset](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/16/9f/0c/02.jpg)](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSmall-Group-Santorini-Wine-Tasting-and-Vineyard-Tour%2Fd959-6174WINE%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+- Rating: 5 (1,990 reviews)
+- From: 187.61 USD
+- Duration: 240 minutes
+Sip your way around Santorini on a half-day wine tour, visiting three traditional wineries dotted around the picturesque island. While savoring up to 12 different varietals made from grapes such as the indigenous Assyrtiko, learn all about the island’s unique viticulture that produces some of the crispest whites and seductively sweet wines in the Mediterranean. Walk around a volcanic vineyard, explore the...
+
+### [**View details and book this activity**](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSmall-Group-Santorini-Wine-Tasting-and-Vineyard-Tour%2Fd959-6174WINE%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+### 4. Santorini Platinum Catamaran Cruise with Meal, BBQ and Open Bar
+
+[![Santorini Platinum Catamaran Cruise with Meal, BBQ and Open Bar](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/10/5c/35/b3.jpg)](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Luxury-Morning-Catamaran-Cruise%2Fd959-122445P4%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+- Rating: 4.9 (1,229 reviews)
+- From: 110.36 USD
+- Duration: 300 minutes
+Experience the legendary beauty of Santorini on a brand new catamaran. Sail to hidden gems like the Red and White Beaches and hot springs, where you can snorkel and swim with provided equipment. Indulge in a homemade meal of BBQ and seafood with an open bar as you toast to an unforgettable sunset over the Aegean Sea.
+
+### [**View details and book this activity**](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Luxury-Morning-Catamaran-Cruise%2Fd959-122445P4%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+### 5. Santorini Gold Catamaran Cruise with BBQ, Drinks and Hotel Pickup
+
+[![Santorini Gold Catamaran Cruise with BBQ, Drinks and Hotel Pickup](https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/16/96/52/64.jpg)](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Gold-Semi-Private-Catamaran-Cruise%2Fd959-122445P7%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+- Rating: 4.9 (1,028 reviews)
+- From: 110.36 USD
+- Duration: 300 minutes
+Go beyond the typical cruise experience on a spacious and stable catamaran, ensuring a smooth ride for everyone. This exclusive tour is limited to just 18 guests, allowing you to enjoy a delicious Greek meal and wine as you sail toward an unforgettable sunset over the Aegean Sea.
+
+### [**View details and book this activity**](https://travel.classroom.wiki/track/viator?label=Santorini&url=https%3A%2F%2Fwww.viator.com%2Ftours%2FSantorini%2FSantorini-Gold-Semi-Private-Catamaran-Cruise%2Fd959-122445P7%3Fmcid%3D42383%26pid%3DP00328746%26medium%3Dapi%26api_version%3D2.0)
+
+## Planning your visit
+
+For a smoother visit to Santorini, group activities by area where possible and allow time for local transport between meeting points. Confirm the exact meeting location, start time, language and accessibility details directly on each activity page. Check seasonal conditions and local travel advice before finalizing your itinerary.
+
+## Before you book
+
+Compare the listed experience details, check the current inclusions and meeting instructions on the official activity page, and confirm dates and availability before booking. Prices and availability can change.
+
+## Explore more activities in Santorini
+
+These are five selected experiences to help you start planning. Discover more tours, attraction tickets, sightseeing trips and local activities available in Santorini.
+
+### [**Explore More Activities in Santorini**](https://travel.classroom.wiki/go/city-santorini)
+
+## Final thoughts
+
+Use this guide as a starting point for planning your time in Santorini. Review the details for each experience and choose the option that best matches your interests, schedule and budget.
